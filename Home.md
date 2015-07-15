@@ -7,6 +7,8 @@ export LD_LIBRARY_PATH=/usr/lib64:/afs/eos.ncsu.edu/project/software/php56/usr/l
 usr/bin/php -dextension_dir=/afs/eos.ncsu.edu/project/software/php56/usr/lib64/php/modules -v
 ```
 
+Since we don't want to have an alias for `php` to be able to specify runtime configuration as a `-d` option (for `extension_dir`) we must configure where PHP finds its extensions as part of the `php.ini` so any automated build process will need to make this change to `php54`, `php56` etc. configuration. Or perhaps we can specify a relative path there and have it be the same for all distributions of PHP.
+
 **Control**
 ```
 eos$ sh php.sh 
