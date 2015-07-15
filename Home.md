@@ -27,3 +27,12 @@ Copyright (c) 1997-2015 The PHP Group
 Zend Engine v2.6.0, Copyright (c) 1998-2015 Zend Technologies
     with Zend OPcache v7.0.6-dev, Copyright (c) 1999-2015, by Zend Technologies
 ```
+
+**With offending extensions removed.. still using shared system libs**
+```bash
+eos$ sh php.sh 
+PHP 5.6.10 (cli) (built: Jul 15 2015 08:00:37) 
+Copyright (c) 1997-2015 The PHP Group
+Zend Engine v2.6.0, Copyright (c) 1998-2015 Zend Technologies
+    with Zend OPcache v7.0.6-dev, Copyright (c) 1999-2015, by Zend Technologies
+```
